@@ -1,4 +1,10 @@
-### How to push to docker hub from local environment.
+## How to push to docker hub
+
+### From GitHub Actions
+
+https://github.com/daido1976/aws-lambda-function-url-emulator/actions/workflows/publish.yaml
+
+### From local
 
 ```sh
 docker login -u daido1976
